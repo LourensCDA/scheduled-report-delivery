@@ -1,0 +1,27 @@
+{
+  "summary": {
+    "Report week": "2026-W48",
+    "Period (SAST)": "Mon 23 Nov 2026 00:00 to Mon 30 Nov 2026 00:00",
+    "Template version": 1,
+    "Events held": 5,
+    "Attendances": 14,
+    "Different members": 12,
+    "Items received": 12,
+    "Items issued": 39,
+    "Items at or below reorder level": 3
+  },
+  "stock": [
+    ["BIT-007", "Drill bit set (13 pc)", 4, 0, 2, 2, 2, "Yes"],
+    ["GLS-006", "Safety glasses", 12, 0, 8, 4, 5, "Yes"],
+    ["GLU-003", "Wood glue 500 ml", 18, 12, 10, 20, 10, "No"],
+    ["HAM-001", "Claw hammer 450 g", 8, 0, 1, 7, 3, "No"],
+    ["SND-009", "Sandpaper pack (assorted)", 30, 0, 18, 12, 15, "Yes"]
+  ],
+  "events": [
+    ["2026-11-24 18:00", "Bicycle repair basics", 10, 4],
+    ["2026-11-25 18:30", "=SUM() basics: spreadsheets for beginners", 12, 3],
+    ["2026-11-26 18:00", "Soldering for beginners", 8, 0],
+    ["2026-11-28 09:00", "Family pottery morning", 15, 5],
+    ["2026-11-29 23:30", "Late-night star-gazing", 20, 2]
+  ]
+}
